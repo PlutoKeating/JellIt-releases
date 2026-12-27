@@ -1,3 +1,5 @@
+> **Archived · not maintained.** 新版本的安装包存档在 https://github.com/PlutoKeating-Causally/JellIt-releases ，下载请到 https://jellit.causally.xyz/download 。
+
 # JellIt — Releases
 
 JellIt 各平台安装包的公开存档。源码不在这里；安装请到官网下载页：https://jellit.causally.xyz/download
